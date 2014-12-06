@@ -1,7 +1,6 @@
-The clients should run as root if we want to backup the complete system. The server however runs as a regular user (e.g. backup). To store all the permissions without being root in the server we need extended attributes in the filesystem where the backups are stored.  
+The clients should run as root if we want to backup the complete system. The server runs as a regular user (e.g. backup). To store all the permissions without being root in the server we need extended attributes in the filesystem where the backups are stored.  
 For an ext3 partition, this can be accomplished by using user_xattr in the mount options in fstab
 
-## Server
 In the server there are two levels of configuration. One is when a new user is created to have clients; the other is when a new client for one of the current users is created to be backed up. Both need to be present
 
 ### Adding a new user
