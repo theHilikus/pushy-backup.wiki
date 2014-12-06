@@ -1,5 +1,3 @@
-## Windows Client
-
 1. Install cwRsync. [Download](http://sourceforge.net/projects/sereds/files/cwRsync/)
 2. For every group, create a copy of the supplied cwrsync.cmd script
 3. Change HOME to  `SET HOME=%CWRSYNCHOME%\config` to have the virtual linux home self contained in crwsync. This is where the .ssh dir will be created
