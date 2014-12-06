@@ -1,3 +1,5 @@
+This is a sample of the backup structure as it will be in the server
+
 * User1
     * Client1 (MySystem_linux)
       * group1 or level of backup (Important.Hourly)
