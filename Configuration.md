@@ -4,7 +4,7 @@ For an ext3 partition, this can be accomplished by using user_xattr in the mount
 ## Server
 In the server there are two levels of configuration. One is when a new user is created to have clients; the other is when a new client for one of the current users is created to be backed up. Both need to be present
 
-### User
+### Adding a new user
 
 1. Add a new user in the rsync daemon user list (passwd) of the form `user:long_password`. The password can be created [here](http://www.pctools.com/guides/password/)
 2. Create a directory in the hard drive for that user
@@ -15,7 +15,7 @@ comment = some comment
 path = <path to dir created in the previous step>
 auth users = <user created in step 1>
 ```
-### Client
+### Adding a new client
 Since a single user can back up several computers, each computer needs its own client 
 
 1. Create a directory inside the user's folder for the named client
